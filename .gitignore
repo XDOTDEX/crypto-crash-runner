@@ -1,0 +1,17 @@
+# Secrets — never commit
+token.txt
+.env
+tg_config.json
+*token*.json
+*secret*
+
+# Live data — never commit
+scores.json
+state.json
+state*.json
+
+# Runtime junk
+*.log
+__pycache__/
+*.bak-*
+*.bak
