@@ -6,8 +6,8 @@
 [![Telegram Bot](https://img.shields.io/badge/TELEGRAM%20BOT-@BtcGamesGTAbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BtcGamesGTAbot)
 
 ▶️ **Web:** https://dexterbots.eu.cc/crashgame/ — no install, just open and play!
-🤖 **Telegram:** [@BtcGamesGTAbot](https://t.me/BtcGamesGTAbot) — play right inside Telegram!
-📢 **Join first:** [@DexterBotsHub](https://t.me/DexterBotsHub) — *Bots & Services*, the must-join channel!
+🤖 **Telegram:** [![Telegram Bot](https://img.shields.io/badge/TELEGRAM%20BOT-@BtcGamesGTAbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BtcGamesGTAbot) — play right inside Telegram!
+📢 **Join first:** [![Channel](https://img.shields.io/badge/CHANNEL-@DexterBotsHub-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DexterBotsHub) — *Bots & Services*, the must-join channel!
 
 ## 🏆 Leaderboard & 🎁 Giveaway
 
@@ -45,24 +45,24 @@ Play, climb the board, and stay in the Top 3 when the week ends!
 
 **DExTER** — follow / say hi:
 
-- 📸 Instagram: [@callmedexter4.0](https://www.instagram.com/callmedexter4.0)
-- ✈️ Telegram: [@xdotdexter](https://t.me/xdotdexter)
-- 🐙 GitHub: [@XDOTDEX](https://github.com/XDOTDEX)
+- 📸 Instagram: [![Instagram](https://img.shields.io/badge/INSTAGRAM-@callmedexter4.0-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/callmedexter4.0)
+- ✈️ Telegram: [![Telegram](https://img.shields.io/badge/TELEGRAM-@xdotdexter-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xdotdexter)
+- 🐙 GitHub: [![GitHub](https://img.shields.io/badge/GITHUB-@XDOTDEX-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX)
 
 ## 🤖 More Bots & Services
 
 Crypto Crash Runner is part of the **Bots & Services** family by **DExTER**:
 
-- 🔔 **Alert Bot** — [@XMoonalert_bot](https://t.me/XMoonalert_bot) — red packet, free mint, keyword & friend-online alerts, watched 24/7
-- 📬 **Gmail Bot** — [@xgmail_github_bot](https://t.me/xgmail_github_bot) — all your Gmail inboxes inside Telegram, instant new-mail alerts & tap-to-copy verification codes
-- ⬇️ **Downloader Bot** — [@AnythingxDownloaderbot](https://t.me/AnythingxDownloaderbot) — videos & MP3s from YouTube, Instagram, X, Facebook and Spotify
-- 🎯 **Crypto Hunt** — [@Cryptohuntxbot](https://t.me/Cryptohuntxbot) — first-come-first-served claim & swap events with your own Binance Agentic Wallet
-- 📮 **AutoPost Pro** — [@autopostxapp](https://t.me/autopostxapp) — scheduled auto-posts to your groups & DMs, sent from your own Telegram account
-- 🛡️ **Dexter Escrow** — [@Textonlyxxxbot](https://t.me/Textonlyxxxbot) · [@SafeDealEscrow1Bot](https://t.me/SafeDealEscrow1Bot) — fully automated OTC escrow on 6 chains, no human middleman
-- 💬 **DexterAutoReplyBot** — [@DexterAutoReplyBot](https://t.me/DexterAutoReplyBot) — auto-replies on the owner's behalf in private chats while he is busy
-- 🎮 **Crypto Crash Runner** — [@BtcGamesGTAbot](https://t.me/BtcGamesGTAbot) — this game!
-- 📢 **Channel** — [Bots & Services (@DexterBotsHub)](https://t.me/DexterBotsHub) — updates, giveaways & winner announcements
-- 🛠️ **Want a bot like these for YOUR group?** Contact [@xdotdexter](https://t.me/xdotdexter)
+- 🔔 **Alert Bot** — [![Telegram](https://img.shields.io/badge/TELEGRAM-@XMoonalert__bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/XMoonalert_bot) — red packet, free mint, keyword & friend-online alerts, watched 24/7
+- 📬 **Gmail Bot** — [![Telegram](https://img.shields.io/badge/TELEGRAM-@xgmail__github__bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xgmail_github_bot) — all your Gmail inboxes inside Telegram, instant new-mail alerts & tap-to-copy verification codes
+- ⬇️ **Downloader Bot** — [![Telegram](https://img.shields.io/badge/TELEGRAM-@AnythingxDownloaderbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AnythingxDownloaderbot) — videos & MP3s from YouTube, Instagram, X, Facebook and Spotify
+- 🎯 **Crypto Hunt** — [![Telegram](https://img.shields.io/badge/TELEGRAM-@Cryptohuntxbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Cryptohuntxbot) — first-come-first-served claim & swap events with your own Binance Agentic Wallet
+- 📮 **AutoPost Pro** — [![Telegram](https://img.shields.io/badge/TELEGRAM-@autopostxapp-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/autopostxapp) — scheduled auto-posts to your groups & DMs, sent from your own Telegram account
+- 🛡️ **Dexter Escrow** — [![Telegram](https://img.shields.io/badge/TELEGRAM-@Textonlyxxxbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Textonlyxxxbot) · [![Telegram](https://img.shields.io/badge/TELEGRAM-@SafeDealEscrow1Bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SafeDealEscrow1Bot) — fully automated OTC escrow on 6 chains, no human middleman
+- 💬 **DexterAutoReplyBot** — [![Telegram](https://img.shields.io/badge/TELEGRAM-@DexterAutoReplyBot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DexterAutoReplyBot) — auto-replies on the owner's behalf in private chats while he is busy
+- 🎮 **Crypto Crash Runner** — [![Telegram](https://img.shields.io/badge/TELEGRAM-@BtcGamesGTAbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BtcGamesGTAbot) — this game!
+- 📢 **Channel** — [![Channel](https://img.shields.io/badge/CHANNEL-@DexterBotsHub-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DexterBotsHub) — Bots & Services — updates, giveaways & winner announcements
+- 🛠️ **Want a bot like these for YOUR group?** Contact [![Telegram](https://img.shields.io/badge/TELEGRAM-@xdotdexter-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xdotdexter)
 
 ---
 
